@@ -1,0 +1,6 @@
+{
+  "name": "melongene",
+  "version": "9.0.0",
+  "private": true,
+  "scripts": { "start": "npx --yes serve public" }
+}

@@ -1,0 +1,11 @@
+/* v9 düzeltmeleri */
+/* telefonda "hepsi mağazada" başlığı kenardan taşmasın */
+.cta .ttl svg{max-width:100%;height:auto;width:min(100%,calc(clamp(34px,10vw,110px)*10.6))}
+/* kabindeki "deneniyor" yazısı açık perdelerin altında kalmasın */
+.kb-now{max-width:70vw}
+/* footer'daki Instagram linki kedinin altında kalmasın */
+@media(min-width:620px){footer{justify-content:flex-start;gap:12px 48px;padding-right:300px}}
+/* eğilen lookbook fotoğrafları sayfayı yana kaydırmasın */
+.col2{overflow-x:clip}
+/* hero fotoğrafı hareket ederken kenarda koyu şerit çıkmasın */
+.hero img{left:-16px;right:-16px;width:calc(100% + 32px)}
